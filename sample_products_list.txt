@@ -1,0 +1,100 @@
+═══════════════════════════════════════════════════════════════════════════════
+10 SAMPLE SHOE PRODUCTS FOR YOUR E-COMMERCE STORE
+═══════════════════════════════════════════════════════════════════════════════
+
+1. NIKE AIR MAX 90
+   Slug: nike-air-max-90
+   Description: Classic running shoe with visible Air cushioning in the heel. Features a leather and synthetic upper with perforations for breathability. Durable rubber outsole provides excellent traction.
+   Price: 129.99
+   Stock: 25
+   Image: https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop
+
+2. ADIDAS ULTRABOOST 22
+   Slug: adidas-ultraboost-22
+   Description: Premium running shoe with responsive Boost midsole technology. Primeknit upper adapts to your foot for a sock-like fit. Continental rubber outsole for superior grip in wet and dry conditions.
+   Price: 179.99
+   Stock: 18
+   Image: https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&h=800&fit=crop
+
+3. CONVERSE CHUCK TAYLOR ALL STAR
+   Slug: converse-chuck-taylor-all-star
+   Description: Iconic canvas sneaker with timeless design. High-top style with rubber toe cap and sidewall. Perfect for casual wear and everyday comfort.
+   Price: 59.99
+   Stock: 40
+   Image: https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&h=800&fit=crop
+
+4. JORDAN 1 RETRO HIGH OG
+   Slug: jordan-1-retro-high-og
+   Description: Legendary basketball sneaker reimagined. Premium leather upper with classic color blocking. Air-Sole unit provides cushioning. A must-have for sneaker collectors.
+   Price: 170.00
+   Stock: 12
+   Image: https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&h=800&fit=crop
+
+5. VANS OLD SKOOL
+   Slug: vans-old-skool
+   Description: Classic skate shoe with the iconic side stripe. Durable suede and canvas upper. Waffle outsole for superior board feel and grip. Timeless style for streetwear enthusiasts.
+   Price: 65.00
+   Stock: 30
+   Image: https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&h=800&fit=crop
+
+6. NEW BALANCE 574
+   Slug: new-balance-574
+   Description: Heritage running shoe with ENCAP midsole technology for superior support and durability. Suede and mesh upper for breathability. Available in multiple colorways.
+   Price: 79.99
+   Stock: 22
+   Image: https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&h=800&fit=crop
+
+7. PUMA SUEDE CLASSIC
+   Slug: puma-suede-classic
+   Description: Original basketball shoe from 1968. Premium suede upper with Formstrip branding. Soft foam midsole for comfort. A street style icon.
+   Price: 69.99
+   Stock: 28
+   Image: https://images.unsplash.com/photo-1605348532760-6753d2c43329?w=800&h=800&fit=crop
+
+8. REEBOK CLASSIC LEATHER
+   Slug: reebok-classic-leather
+   Description: Timeless athletic shoe with full-grain leather upper. EVA midsole provides lightweight cushioning. Classic design that never goes out of style.
+   Price: 74.99
+   Stock: 20
+   Image: https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=800&h=800&fit=crop
+
+9. AIR FORCE 1 LOW
+   Slug: air-force-1-low
+   Description: Nike basketball heritage in a low-top design. Perforations on the toe for breathability. Air-Sole unit in the heel for impact protection. Clean, versatile style.
+   Price: 89.99
+   Stock: 35
+   Image: https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=800&h=800&fit=crop
+
+10. ON CLOUDRUNNER
+    Slug: on-cloudrunner
+    Description: Swiss-engineered running shoe with CloudTec cushioning. Zero-gravity feel with maximum cushioning. Speedboard propels you forward. Perfect for long-distance running.
+    Price: 139.99
+    Stock: 15
+    Image: https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&h=800&fit=crop
+
+═══════════════════════════════════════════════════════════════════════════════
+HOW TO ADD THESE PRODUCTS:
+═══════════════════════════════════════════════════════════════════════════════
+
+OPTION 1: Using Admin Panel (Recommended)
+1. Go to http://localhost/fullstack_project/public/admin
+2. Click "Add New Product"
+3. Copy and paste the details from above for each product
+4. The slug will be auto-generated, so you can skip that field
+
+OPTION 2: Using phpMyAdmin
+1. Open phpMyAdmin
+2. Select your 'shoeshop' database
+3. Click on 'products' table
+4. Go to SQL tab
+5. Copy and paste the SQL from sample_products.sql file
+6. Click "Go" to execute
+
+OPTION 3: One by One in phpMyAdmin
+1. Open phpMyAdmin → shoeshop database → products table
+2. Click "Insert" tab
+3. Fill in each field using the data above
+4. Repeat for all 10 products
+
+═══════════════════════════════════════════════════════════════════════════════
+

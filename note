@@ -1,0 +1,4 @@
+// use this if u need to add item 
+
+INSERT INTO products (name, slug, description, price, stock, image, category_id) 
+VALUES ('Your Product Name', 'your-product-slug', 'Your product description', 99.99, 10, 'https://your-image-url.com/image.jpg', NULL);
